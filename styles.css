@@ -143,3 +143,13 @@ nav a.active{border-color:var(--accent)}
 .mini-features.vertical{flex-direction:column;gap:8px}
 .footer-brand{display:flex;gap:14px;align-items:center}.footer-contact p{margin:2px 0}.copyright{width:100%;text-align:right;font-size:12px}
 @media(max-width:900px){.header-right{align-items:flex-start;flex-direction:column}.callout{display:none}.copyright{text-align:left}}
+
+/* Detailed turbine watermark, like the mockup */
+body::before{
+  left:-190px;
+  width:min(560px,70vw);
+  height:100vh;
+  opacity:.15;
+  mix-blend-mode:screen;
+  background:url("turbine-background.jpg") center top / cover no-repeat;
+}
