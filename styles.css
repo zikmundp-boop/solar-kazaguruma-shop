@@ -125,3 +125,21 @@ footer span { color: var(--muted); font-size: 12px; }
   .price-box { align-items: flex-start; flex-direction: column; }
   button { width: 100%; }
 }
+
+/* Faithful to approved mockup */
+.header-right{display:flex;align-items:center;gap:clamp(18px,3vw,42px)}
+nav a.active{border-color:var(--accent)}
+.cart{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:10px 20px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:10px}
+.benefits .icon{display:block;color:var(--accent);font-size:34px;line-height:1;margin-bottom:12px}
+.order{min-width:190px;border-radius:14px;padding:20px 28px;font-size:18px;box-shadow:0 10px 35px rgba(232,135,58,.25)}
+.mini-features{display:flex;flex-wrap:wrap;gap:14px 28px;color:var(--muted);font-size:13px;margin:18px 2px}
+.callout{position:absolute;color:#fff;font-size:14px;line-height:1.45;text-shadow:0 2px 10px rgba(0,0,0,.75)}
+.callout::before{content:"";position:absolute;width:74px;height:1px;background:rgba(255,255,255,.85);top:50%}
+.callout-blades{right:7%;top:31%}.callout-blades::before{right:105%}
+.callout-base{right:5%;bottom:17%}.callout-base::before{right:105%;transform:rotate(-18deg);transform-origin:right}
+.card-icon{color:var(--accent);margin-right:16px;font-size:34px;vertical-align:-4px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:5px 16px;background:rgba(255,255,255,.03)}
+.mini-features.vertical{flex-direction:column;gap:8px}
+.footer-brand{display:flex;gap:14px;align-items:center}.footer-contact p{margin:2px 0}.copyright{width:100%;text-align:right;font-size:12px}
+@media(max-width:900px){.header-right{align-items:flex-start;flex-direction:column}.callout{display:none}.copyright{text-align:left}}
